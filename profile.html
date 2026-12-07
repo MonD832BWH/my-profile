@@ -1,36 +1,159 @@
 <!DOCTYPE html>
-<html xmlns:mso="urn:schemas-microsoft-com:office:office" xmlns:msdt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882">
-	<head>
-		<meta charset="utf-8">
-		<meta name="viewport" content="width=device-width, initial-scale=1">
-		<title>Name's Profile</title>
-	
-<!--[if gte mso 9]><xml>
-<mso:CustomDocumentProperties>
-<mso:xd_Signature msdt:dt="string"></mso:xd_Signature>
-<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor msdt:dt="string">SharePoint App</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Editor>
-<mso:Order msdt:dt="string">300.000000000000</mso:Order>
-<mso:xd_ProgID msdt:dt="string"></mso:xd_ProgID>
-<mso:_ExtendedDescription msdt:dt="string"></mso:_ExtendedDescription>
-<mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author msdt:dt="string">SharePoint App</mso:display_urn_x003a_schemas-microsoft-com_x003a_office_x003a_office_x0023_Author>
-<mso:ComplianceAssetId msdt:dt="string"></mso:ComplianceAssetId>
-<mso:TemplateUrl msdt:dt="string"></mso:TemplateUrl>
-<mso:ReferenceId msdt:dt="string"></mso:ReferenceId>
-<mso:ContentTypeId msdt:dt="string">0x010100D41023D44B74F341A84551D65F1507A6</mso:ContentTypeId>
-<mso:TriggerFlowInfo msdt:dt="string"></mso:TriggerFlowInfo>
-<mso:_SourceUrl msdt:dt="string"></mso:_SourceUrl>
-<mso:_SharedFileIndex msdt:dt="string"></mso:_SharedFileIndex>
-</mso:CustomDocumentProperties>
-</xml><![endif]-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Name | Personal Page</title>
+  <style>
+    :root {
+      --bg: #f4f6fb;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --accent: #0018f1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      background: var(--accent);
+      color: #fff;
+      text-align: center;
+      padding: 48px 16px 80px;
+    }
+    header h1 { font-size: 2rem; }
+    header p { opacity: 0.9; }
+    main {
+      max-width: 800px;
+      margin: -56px auto 40px;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+    }
+    .profile {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .profile img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid var(--accent);
+    }
+    .profile h2 { font-size: 1.5rem; }
+    .profile .tagline { color: var(--muted); }
+    h3 {
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    table { width: 100%; border-collapse: collapse; }
+    td { padding: 8px 4px; border-bottom: 1px solid #eee; }
+    td:first-child { font-weight: 600; width: 40%; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+  </style>
 </head>
-	<body bgcolor="#4A6382">
-		<center>
-			<h1>Ramon Miguel A. Cariaso</h1>
-			<h3>IT254</h3>
-			<img src="my_profile.jpg" alt="Image not found">
-			<p>
-				Railfan; Likes commuting(unless I cant catch my jeep, I hate it).
-			</p>
-		</center>
-	</body>
+<body>
+
+  <header>
+    <h1>Welcome to My Page</h1>
+	<h3>IT254</h3>
+    <p>Hello</p>
+  </header>
+
+  <main>
+
+    <!-- Profile -->
+    <section class="card profile">
+      <!-- Put your photo in the same folder and name it photo.jpg -->
+      <img src="my_profile.jpg" alt="Image Not Found">
+      <div>
+        <h2>Ramon Miguel A. Cariaso</h2>
+        <p class="tagline">College Student of National University Fairview</p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="card">
+      <h3>About Me</h3>
+      <p>
+        Hi! I'm a college student who is learning and exploring new things.
+        Write a short intro about yourself here.
+      </p>
+    </section>
+
+    <!-- Basic info -->
+    <section class="card">
+      <h3>Basic Information</h3>
+      <table>
+        <tr><td>Name</td><td>Ramon Miguel A. Cariaso</td></tr>
+        <tr><td>Age</td><td>20</td></tr>
+        <tr><td>Course</td><td>BSIT</td></tr>
+        <tr><td>Year Level</td><td>2nd Year</td></tr>
+        <tr><td>School</td><td>National University Fairview</td></tr>
+      </table>
+    </section>
+
+    <!-- Interests -->
+    <section class="card">
+      <h3>Hobbies &amp; Interests</h3>
+      <ul>
+        <li>Railfanning</li>
+        <li>Bus Spotting</li>
+        <li>Photography</li>
+      </ul>
+    </section>
+
+    <!-- Skills -->
+    <section class="card">
+      <h3>Skills</h3>
+      <ul>
+        <li>Coding</li>
+        <li>Commuting Anywhere</li>
+        <li>Saving Money</li>
+      </ul>
+    </section>
+
+    <!-- Goals -->
+    <section class="card">
+      <h3>Goals</h3>
+      <p>Yumaman</p>
+    </section>
+
+    <!-- Contact -->
+    <section class="card">
+      <h3>Contact &amp; Links</h3>
+      <ul>
+        <li>GitHub: <a href="https://mond832bwh.github.io/my-profile/profile.html">github.com/mond832bwh.github.io</a></li>
+        <li>Email: <a href="cariasorma@students.nu-fairview.edu.ph">cariasorma@students.nu-fairview.edu.ph</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    &copy; 2026 Your Name. Made with HTML &amp; CSS.
+  </footer>
+
+</body>
 </html>
